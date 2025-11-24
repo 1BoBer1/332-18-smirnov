@@ -1,0 +1,18 @@
+@startuml
+
+actor Customer
+participant App
+participant Server
+participant Manager
+
+Customer -> App: Открыть авто
+App -> Server: Запрос данных авто
+Server --> App: Данные авто
+Customer -> App: Запрос тест-драйва
+App -> Server: Создать заявку
+Server -> Manager: Уведомление
+Manager -> Server: Подтверждение
+Server -> App: Статус обновлён
+App -> Customer: Показать результат
+
+@enduml

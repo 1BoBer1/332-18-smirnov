@@ -1,0 +1,26 @@
+@startuml
+
+package "Мобильное приложение" {
+  [UI Module]
+  [Auth Module]
+  [Catalog Module]
+  [TestDrive Module]
+  [Chat Module]
+}
+
+package "Backend Server" {
+  [API Service]
+  [Database Service]
+  [Notification Service]
+}
+
+UI Module --> API Service
+Auth Module --> API Service
+Catalog Module --> API Service
+TestDrive Module --> API Service
+Chat Module --> API Service
+
+API Service --> Database Service
+API Service --> Notification Service
+
+@enduml

@@ -1,0 +1,52 @@
+@startuml
+
+class User {
+  - id: int
+  - name: string
+  - phone: string
+  - role: string
+  + login()
+  + logout()
+}
+
+class Car {
+  - id: int
+  - brand: string
+  - model: string
+  - price: double
+  - year: int
+  - description: string
+  - images: List<string>
+  + getFullName()
+}
+
+class TestDriveRequest {
+  - id: int
+  - userId: int
+  - carId: int
+  - date: datetime
+  - status: string
+  + approve()
+  + reject()
+}
+
+class CreditRequest {
+  - id: int
+  - userId: int
+  - amount: double
+  - result: string
+}
+
+class Chat {
+  - chatId: int
+  - userId: int
+  - managerId: int
+  + sendMessage()
+}
+
+User "1" -- "*" TestDriveRequest
+User "1" -- "*" CreditRequest
+User "1" -- "*" Chat
+Car  "1" -- "*" TestDriveRequest
+
+@enduml
