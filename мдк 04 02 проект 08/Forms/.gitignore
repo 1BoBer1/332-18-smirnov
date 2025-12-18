@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# PHP / IDE
+.vscode/
+.idea/
+*.log
+
+# SQLite
+backend/database.db
+
+# Системные файлы
+.DS_Store
+Thumbs.db

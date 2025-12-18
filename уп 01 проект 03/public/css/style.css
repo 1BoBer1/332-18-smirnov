@@ -1,0 +1,9 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* здесь могут быть стили основного сайта */
+/* страница test_results.php просто их наследует */

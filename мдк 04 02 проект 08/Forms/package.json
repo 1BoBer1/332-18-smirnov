@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-php-sqlite",
+  "version": "1.0.0",
+  "description": "Простой портфолио-сайт с регистрацией/авторизацией на PHP и SQLite",
+  "scripts": {
+    "start": "php -S localhost:8000 -t ."
+  },
+  "author": "",
+  "license": "MIT"
+}
